@@ -3,6 +3,7 @@
     <device id="retina6_12" orientation="portrait" appearance="light"/>
     <dependencies>
         <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="24504"/>
+        <capability name="Image references" minToolsVersion="12.0"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="System colors in document resources" minToolsVersion="11.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
@@ -16,34 +17,82 @@
                         <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8Ju-do-dnm">
-                                <rect key="frame" x="146" y="652" width="101" height="57"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="plain" title="Click">
-                                    <backgroundConfiguration key="background">
-                                        <color key="backgroundColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
-                                    </backgroundConfiguration>
-                                    <color key="baseForegroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
-                                </buttonConfiguration>
-                                <connections>
-                                    <action selector="counterTouchUp:" destination="BYZ-38-t0r" eventType="touchUpInside" id="L1W-t4-acc"/>
-                                </connections>
-                            </button>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="lxBpMLlV-ClOZkFsbwJVX3r46diq-vwqLB58qnlreWzZJOcntnv-zPj2dm_NBRZTLohRUDXU-7PxOsK2vRXnE5Wn" translatesAutoresizingMaskIntoConstraints="NO" id="1ue-pF-baN">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                                <color key="backgroundColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                            </imageView>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="0" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="N1Y-9e-Smu">
-                                <rect key="frame" x="0.0" y="254" width="393" height="244"/>
+                                <rect key="frame" x="-1" y="40" width="393" height="379"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
-                                <fontDescription key="fontDescription" name="Impact" family="Impact" pointSize="200"/>
-                                <color key="textColor" white="0.33333333329999998" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <fontDescription key="fontDescription" name="Impact" family="Impact" pointSize="255"/>
+                                <color key="textColor" white="1" alpha="0.90747236394557829" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
                                 <nil key="highlightedColor"/>
                             </label>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="8Ju-do-dnm">
+                                <rect key="frame" x="198" y="356" width="154" height="63"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="boldSystem" pointSize="52"/>
+                                <color key="tintColor" red="0.70735904719999998" green="0.0" blue="0.01178931745" alpha="1" colorSpace="calibratedRGB"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal">
+                                    <color key="titleColor" red="0.70735904719999998" green="0.0" blue="0.01178931745" alpha="1" colorSpace="calibratedRGB"/>
+                                    <imageReference key="image" image="plus" catalog="system" symbolScale="large"/>
+                                </state>
+                                <connections>
+                                    <action selector="counterTouchUp:" destination="BYZ-38-t0r" eventType="touchUpInside" id="cwB-QE-yY2"/>
+                                </connections>
+                            </button>
+                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" fixedFrame="YES" editable="NO" text="История изменений:" translatesAutoresizingMaskIntoConstraints="NO" id="74z-94-ynt">
+                                <rect key="frame" x="0.0" y="440" width="394" height="278"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                <color key="textColor" systemColor="labelColor"/>
+                                <fontDescription key="fontDescription" type="system" weight="semibold" pointSize="22"/>
+                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                            </textView>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Nqy-89-1gM" userLabel="minus Button">
+                                <rect key="frame" x="41" y="359" width="154" height="57"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" red="0.0" green="0.1159005186" blue="0.76059877620000005" alpha="1" colorSpace="calibratedRGB"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal">
+                                    <color key="titleColor" red="0.0" green="0.1159005186" blue="0.76059877620000005" alpha="1" colorSpace="calibratedRGB"/>
+                                    <imageReference key="image" image="minus" catalog="system" symbolScale="large"/>
+                                </state>
+                                <connections>
+                                    <action selector="minusTouchUp:" destination="BYZ-38-t0r" eventType="touchUpInside" id="uAD-pH-4sG"/>
+                                </connections>
+                            </button>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="cUW-QX-4rC">
+                                <rect key="frame" x="1" y="726" width="393" height="70"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <color key="tintColor" systemColor="secondarySystemBackgroundColor"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                    <imageReference key="image" image="arrow.trianglehead.clockwise" catalog="system" symbolScale="large"/>
+                                </state>
+                                <connections>
+                                    <action selector="resetTouchUp:" destination="BYZ-38-t0r" eventType="touchUpInside" id="Ebh-Ad-9sE"/>
+                                </connections>
+                            </button>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="1ue-pF-baN" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="TVr-44-o3I"/>
+                            <constraint firstAttribute="bottom" secondItem="1ue-pF-baN" secondAttribute="bottom" id="Zzh-g2-jVr"/>
+                            <constraint firstItem="1ue-pF-baN" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="cvi-IN-5Md"/>
+                            <constraint firstItem="1ue-pF-baN" firstAttribute="trailing" secondItem="6Tk-OE-BBY" secondAttribute="trailing" id="x55-CN-rM9"/>
+                        </constraints>
                     </view>
                     <connections>
-                        <outlet property="counterButton" destination="8Ju-do-dnm" id="T8Z-Nl-t7F"/>
+                        <outlet property="MinusButton" destination="Nqy-89-1gM" id="wvF-aW-WA7"/>
+                        <outlet property="counterButton" destination="8Ju-do-dnm" id="0PH-te-A2w"/>
                         <outlet property="counterLabel" destination="N1Y-9e-Smu" id="Z8K-rO-8YR"/>
+                        <outlet property="historyText" destination="74z-94-ynt" id="N13-hp-3AW"/>
+                        <outlet property="minusButton" destination="Nqy-89-1gM" id="iNs-2o-aGJ"/>
+                        <outlet property="resetButton" destination="cUW-QX-4rC" id="add-Jg-Ghg"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
@@ -52,6 +101,16 @@
         </scene>
     </scenes>
     <resources>
+        <image name="arrow.trianglehead.clockwise" catalog="system" width="119" height="128"/>
+        <image name="lxBpMLlV-ClOZkFsbwJVX3r46diq-vwqLB58qnlreWzZJOcntnv-zPj2dm_NBRZTLohRUDXU-7PxOsK2vRXnE5Wn" width="1320" height="2346"/>
+        <image name="minus" catalog="system" width="128" height="26"/>
+        <image name="plus" catalog="system" width="128" height="113"/>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="secondarySystemBackgroundColor">
+            <color red="0.94901960780000005" green="0.94901960780000005" blue="0.96862745100000003" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>
